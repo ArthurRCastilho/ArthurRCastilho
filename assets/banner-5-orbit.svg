@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Arthur Castilho — Full Stack Developer: mobile (Flutter, Dart), front-end (Vue, Next.js) e back-end (Node.js, TypeScript)">
+  <defs>
+    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
+    <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#1C1B19" fill-opacity="0.05"/>
+      <circle cx="4" cy="4" r="0.5" fill="#1C1B19" fill-opacity="0.04"/>
+    </pattern>
+    <style>
+      .spin { transform-origin: 905px 160px; animation: spin 60s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg) } }
+      @media (prefers-reduced-motion: reduce) { .spin { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#round)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="1200" height="320" fill="#F6F1E7"/>
+    <rect width="1200" height="320" fill="url(#grain)"/>
+
+    <!-- coluna de texto, estilo editorial -->
+    <text x="72" y="58" font-size="12" font-weight="700" letter-spacing="3" fill="#6B665C">ARTHUR RODRIGUES CASTILHO — BRASIL</text>
+    <rect x="72" y="70" width="460" height="1.2" fill="#1C1B19" opacity="0.8"/>
+    <text x="68" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="66" fill="#1C1B19">Full Stack</text>
+    <text x="70" y="198" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-style="italic" fill="#1C1B19">developer<tspan fill="#E4572E">.</tspan></text>
+    <circle cx="74" cy="234" r="5" fill="#02569B"/><text x="88" y="238" font-size="13" font-weight="700" letter-spacing="2" fill="#1C1B19">MOBILE</text><text x="196" y="238" font-size="13" fill="#6B665C">Flutter · Dart</text><circle cx="74" cy="258" r="5" fill="#42B883"/><text x="88" y="262" font-size="13" font-weight="700" letter-spacing="2" fill="#1C1B19">FRONT-END</text><text x="196" y="262" font-size="13" fill="#6B665C">Vue · Next.js</text><circle cx="74" cy="282" r="5" fill="#3C873A"/><text x="88" y="286" font-size="13" font-weight="700" letter-spacing="2" fill="#1C1B19">BACK-END</text><text x="196" y="286" font-size="13" fill="#6B665C">Node.js · TypeScript</text>
+
+    <!-- sistema orbital -->
+    <g class="spin">
+      <circle cx="905" cy="160" r="168" fill="none" stroke="#1C1B19" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="1 9"/>
+    </g>
+    <circle cx="905" cy="160" r="64" fill="none" stroke="#1C1B19" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="2 5"/><circle cx="905" cy="160" r="104" fill="none" stroke="#1C1B19" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="2 5"/><circle cx="905" cy="160" r="142" fill="none" stroke="#1C1B19" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="2 5"/>
+    <g><animateMotion dur="16s" begin="0.00s" repeatCount="indefinite" path="M841,160 A64,64 0 1 1 969,160 A64,64 0 1 1 841,160"/><circle r="10" fill="#02569B"/><circle r="10" fill="none" stroke="#F6F1E7" stroke-width="2.5"/><rect x="14" y="-11" width="68" height="22" rx="11" fill="#FFFFFF" stroke="#1C1B19" stroke-opacity="0.12"/><text x="48" y="4.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1C1B19">Flutter</text></g><g><animateMotion dur="16s" begin="-8.00s" repeatCount="indefinite" path="M841,160 A64,64 0 1 1 969,160 A64,64 0 1 1 841,160"/><circle r="10" fill="#0175C2"/><circle r="10" fill="none" stroke="#F6F1E7" stroke-width="2.5"/><rect x="14" y="-11" width="46" height="22" rx="11" fill="#FFFFFF" stroke="#1C1B19" stroke-opacity="0.12"/><text x="37" y="4.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1C1B19">Dart</text></g><g><animateMotion dur="26s" begin="-3.38s" repeatCount="indefinite" path="M801,160 A104,104 0 1 0 1009,160 A104,104 0 1 0 801,160"/><circle r="10" fill="#42B883"/><circle r="10" fill="none" stroke="#F6F1E7" stroke-width="2.5"/><rect x="14" y="-11" width="39" height="22" rx="11" fill="#FFFFFF" stroke="#1C1B19" stroke-opacity="0.12"/><text x="34" y="4.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1C1B19">Vue</text></g><g><animateMotion dur="26s" begin="-16.38s" repeatCount="indefinite" path="M801,160 A104,104 0 1 0 1009,160 A104,104 0 1 0 801,160"/><circle r="10" fill="#1C1B19"/><circle r="10" fill="none" stroke="#F6F1E7" stroke-width="2.5"/><rect x="14" y="-11" width="68" height="22" rx="11" fill="#FFFFFF" stroke="#1C1B19" stroke-opacity="0.12"/><text x="48" y="4.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1C1B19">Next.js</text></g><g><animateMotion dur="38s" begin="-9.88s" repeatCount="indefinite" path="M763,160 A142,142 0 1 1 1047,160 A142,142 0 1 1 763,160"/><circle r="10" fill="#3C873A"/><circle r="10" fill="none" stroke="#F6F1E7" stroke-width="2.5"/><rect x="14" y="-11" width="68" height="22" rx="11" fill="#FFFFFF" stroke="#1C1B19" stroke-opacity="0.12"/><text x="48" y="4.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1C1B19">Node.js</text></g><g><animateMotion dur="38s" begin="-28.88s" repeatCount="indefinite" path="M763,160 A142,142 0 1 1 1047,160 A142,142 0 1 1 763,160"/><circle r="10" fill="#3178C6"/><circle r="10" fill="none" stroke="#F6F1E7" stroke-width="2.5"/><rect x="14" y="-11" width="89" height="22" rx="11" fill="#FFFFFF" stroke="#1C1B19" stroke-opacity="0.12"/><text x="58" y="4.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1C1B19">TypeScript</text></g>
+    <circle cx="905" cy="160" r="34" fill="#1C1B19"/>
+    <circle cx="905" cy="160" r="40" fill="none" stroke="#1C1B19" stroke-opacity="0.25">
+      <animate attributeName="r" values="36;52" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.35;0" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="905" y="169" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" fill="#F6F1E7">AC</text>
+  </g>
+</svg>
